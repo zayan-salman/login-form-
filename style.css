@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.login-box {
+    width: 380px;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+
+    color: white;
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-box > p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 5px;
+
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #aaa;
+
+    outline: none;
+
+    color: white;
+    font-size: 16px;
+}
+
+.input-box label {
+    position: absolute;
+    left: 5px;
+    top: 12px;
+
+    color: #aaa;
+
+    pointer-events: none;
+
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -15px;
+    font-size: 12px;
+    color: #00d4ff;
+}
+
+.input-box input:focus {
+    border-bottom-color: #00d4ff;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #00d4ff;
+    color: #111;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 212, 255, 0.3);
+}
+
+#message {
+    margin-top: 20px;
+    text-align: center;
+}
